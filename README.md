@@ -33,16 +33,20 @@
    ```
    LearnS/
    ├── client/
-   │   ├── LearnSClient.java      # TCP socket client & automatic reconnect logic
-   │   └── LearnSGUI.java         # Swing Kanban board & live chat UI
+   │   ├── LearnSClient.java          # TCP socket client & automatic reconnect logic
+   │   └── LearnSGUI.java             # Swing Kanban board & live chat UI
    ├── server/
-   │   ├── LearnSServer.java      # Multithreaded TCP server & session broadcaster
-   │   ├── ClientHandler.java     # Per-client command parser & protocol handler
-   │   └── DatabaseManager.java   # SQLite JDBC persistence layer
+   │   ├── LearnSServer.java          # Multithreaded TCP server & session broadcaster
+   │   ├── ClientHandler.java         # Per-client command parser & protocol handler
+   │   └── DatabaseManager.java       # SQLite JDBC persistence layer
    ├── database/
-   │   └── schema.sql             # SQLite table definitions (tasks & messages)
+   │   └── schema.sql                 # SQLite table definitions (tasks & messages)
    ├── docs/
-   │   └── protocol.md            # Client-server communication protocol specification
+   │   ├── protocol.md                # Client-server communication protocol specification
+   │   ├── user-guide.md              # Application usage guide & screenshots
+   │   └── troubleshooting.md         # Common network/setup issues & solutions
+   ├── tests/
+   │   └── ConcurrencyTest.java       # Multi-client load & concurrency test suite
    └── lib/
       └── sqlite-jdbc-3.45.1.0.jar
    ```
