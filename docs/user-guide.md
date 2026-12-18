@@ -60,6 +60,9 @@ java -cp "out;lib/*" LearnSGUI 127.0.0.1 5050
 - **Live Chat:** Type in the bottom-right input box and press `Enter` or click **Send** to broadcast messages with `HH:mm` timestamps.
 - **Automatic Reconnect:** If the connection drops, the status banner switches to `DISCONNECTED` / `RECONNECTING` and automatically retries with exponential backoff (2s, 4s, 8s, up to 10s).
 
+<img width="1068" height="659" alt="{3BD93861-D430-4415-A562-6D53F6811E29}" src="https://github.com/user-attachments/assets/925c5e83-e21c-43ce-ba1e-91a598bd3dbc" />
+
+
 ## Running Automated Tests (`ConcurrencyTest`)
 `ConcurrencyTest` validates multi-client connectivity, protocol robustness, concurrent task/chat operations, persistence, crash recovery, and resource cleanup, then saves a report to `tests/reports/`.
 
